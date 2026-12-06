@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "FastAPI 服务脚手架（业务无关，复制即用）"
 requires-python = ">=3.13"
 dependencies = [
-  "fastapi>=0.143",
+  "fastapi>=0.165.1",
   "pydantic-settings>=2.7",
   # StarletteHTTPException 直接 import，按 deptry 纪律声明为一等依赖
   "starlette>=1.8,<2",
